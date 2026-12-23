@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AxQuickLook</string>
+    <string name="calendar_in_time">sau %d phút</string>
+    <string name="calendar_now">bây giờ</string>
+    <string name="calendar_tomorrow">Ngày mai</string>
+    <string name="calendar_yesterday">Hôm qua</string>
+
+    <string name="quicklook_settings_title">QuickLook</string>
+    <string name="quicklook_settings_subtitle">Cấu hình nguồn dữ liệu Smartspace</string>
+
+    <string name="quicklook_category_sources">Nguồn dữ liệu</string>
+    <string name="quicklook_category_smartspace">Smartspace</string>
+
+    <string name="quicklook_weather_title">Thời tiết</string>
+    <string name="quicklook_weather_summary">Tình trạng thời tiết hiện tại từ OmniJaws</string>
+    <string name="quicklook_calendar_title">Lịch</string>
+    <string name="quicklook_calendar_summary">Sự kiện lịch sắp tới</string>
+    <string name="quicklook_alarm_title">Báo thức tiếp theo</string>
+    <string name="quicklook_alarm_summary">Thời gian báo thức tiếp theo</string>
+    <string name="quicklook_media_title">Phương tiện</string>
+    <string name="quicklook_media_summary">Thông tin nội dung đang phát</string>
+    <string name="quicklook_now_playing_title">Đang phát</string>
+    <string name="quicklook_now_playing_summary">Nhận diện nhạc xung quanh từ Google</string>
+    <string name="quicklook_google_smartspace_title">Google Smartspace</string>
+    <string name="quicklook_google_smartspace_summary">Thời tiết, hẹn giờ, thể thao và hơn thế nữa từ Google</string>
+    <string name="quicklook_smartspacer_title">Smartspacer</string>
+    <string name="quicklook_smartspacer_summary">Mục tiêu từ ứng dụng Smartspacer</string>
+</resources>
